@@ -2,17 +2,7 @@
 
 A toaster on your desk. Each game is 5 orders: the ticket says how the customer wants the toast, light, golden or dark. Drop the bread, watch it brown, and pop it when the color matches. Every order comes with a random bread that browns at its own speed, and toast left too long smokes, then catches fire.
 
-<img src="screenshots/front-1.png" width="576" alt="Toaster, the front display">
-<img src="screenshots/front-2.png" width="576" alt="Toaster, the front display">
-<img src="screenshots/front-3.png" width="576" alt="Toaster, the front display">
-<img src="screenshots/front-4.png" width="576" alt="Toaster, the front display">
-<img src="screenshots/front-5.png" width="576" alt="Toaster, the front display">
-<img src="screenshots/front-6.png" width="576" alt="Toaster, the front display">
-<img src="screenshots/front-7.png" width="576" alt="Toaster, the front display">
-<img src="screenshots/front-8.png" width="576" alt="Toaster, the front display">
-<img src="screenshots/front-9.png" width="576" alt="Toaster, the front display">
-<img src="screenshots/back-1.png" width="480" alt="Toaster, the back display">
-<img src="screenshots/back-2.png" width="480" alt="Toaster, the back display">
+![Toaster on the BUSY Bar](media/demo.gif)
 
 ## How to use
 
