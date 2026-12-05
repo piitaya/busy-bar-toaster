@@ -1,7 +1,7 @@
 {
   "category": "games",
-  "short_description": "Toast 5 orders on your desk: drop the bread, pop it at the right color.",
-  "description": "## How to play\nEach game is 5 orders. The ticket says how the customer wants the toast: light, golden or dark. Press Start to drop the bread, watch it brown, and press Start again to pop it when the color matches. The closer you get, the more points, up to 100 a toast. Wait too long and it smokes, then catches fire.\n\nEvery order comes with a random bread (toast, whole wheat, brioche, rye or sourdough), and each one browns at its own speed.\n\nThe back display keeps the ticket, your score for each round and your best game.\n\n## Settings\n**Sound** and **Lights** (the LED blinks while the bread heats) can be turned off in the app's settings.",
+  "short_description": "Five orders, one toaster: pop each slice at the right color, and try not to burn the toast.",
+  "description": "## How to play\nYou run a toaster for 5 orders. Each ticket asks for light, golden or dark toast, and you have to pop the slice when the color matches. The closer you get, the more points, up to 100 per toast.\n\nCareful though: leave it in too long and it starts smoking, then the toaster catches fire and you serve charcoal.\n\nEach order comes with a random bread that browns at its own speed. Brioche goes fast, sourdough takes its time.\n\nYour best game stays on the bar. Sound and LED blinks can be turned off in the settings.",
   "changelog": "First release.",
   "screenshots": [
     "screenshots/front-1.png",
