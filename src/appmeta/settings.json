@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "version": 2,
+  "fields": {
+    "sound": { "type": "boolean", "label": "Sound", "default": true },
+    "lights": { "type": "boolean", "label": "Lights", "default": true }
+  }
+}

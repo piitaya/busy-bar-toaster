@@ -1,0 +1,21 @@
+{
+  "category": "games",
+  "short_description": "Toast 5 orders on your desk: drop the bread, pop it at the right color.",
+  "description": "## How to play\nEach game is 5 orders. The ticket says how the customer wants the toast: light, golden or dark. Press Start to drop the bread, watch it brown, and press Start again to pop it when the color matches. The closer you get, the more points, up to 100 a toast. Wait too long and it smokes, then catches fire.\n\nEvery order comes with a random bread (toast, whole wheat, brioche, rye or sourdough), and each one browns at its own speed.\n\nThe back display keeps the ticket, your score for each round and your best game.\n\n## Settings\n**Sound** and **Lights** (the LED blinks while the bread heats) can be turned off in the app's settings.",
+  "changelog": "First release.",
+  "screenshots": [
+    "screenshots/front-1.png",
+    "screenshots/front-2.png",
+    "screenshots/front-3.png",
+    "screenshots/front-4.png",
+    "screenshots/front-5.png",
+    "screenshots/front-6.png",
+    "screenshots/front-7.png",
+    "screenshots/front-8.png",
+    "screenshots/front-9.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-1.png",
+    "screenshots/back-2.png"
+  ]
+}

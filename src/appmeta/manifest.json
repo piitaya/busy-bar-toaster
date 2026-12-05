@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.piitaya.toaster",
+  "name": "Toaster",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "A toaster on your desk: drop the bread, pop it at the perfect golden.",
+  "author": "piitaya"
+}
