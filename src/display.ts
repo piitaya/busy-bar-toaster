@@ -1,7 +1,10 @@
 import type { BusyBar } from "@busy-app/busy-lib";
 import type { Element } from "./art";
 
-type Device = {
+export const CHECK_MS = 2000;
+const NOTHING_SHOWN = 400;
+
+export type Device = {
   DisplayDraw(params: Parameters<BusyBar["DisplayDraw"]>[0]): Promise<unknown>;
   DisplayClear(params: NonNullable<Parameters<BusyBar["DisplayClear"]>[0]>): Promise<unknown>;
 };
@@ -19,6 +22,28 @@ export function createDisplay(
   let dirty = false;
   let stopped = false;
   let led: string | undefined;
+  let check: ReturnType<typeof setInterval> | null = null;
+
+  async function restoreIfTaken(): Promise<void> {
+    try {
+      await device.DisplayClear({ application_name: app, element_ids: [] });
+    } catch (err) {
+      if ((err as { status?: number } | null)?.status === NOTHING_SHOWN) {
+        shown = new Map();
+        dirty = true;
+      }
+    }
+    await flush();
+  }
+
+  function run(work: () => Promise<void>): void {
+    drawing = true;
+    work()
+      .catch(report)
+      .finally(() => {
+        drawing = false;
+      });
+  }
 
   async function flush(): Promise<void> {
     while (dirty && !stopped) {
@@ -59,14 +84,12 @@ export function createDisplay(
   }
 
   function update(): void {
+    if (stopped) return;
     dirty = true;
-    if (drawing) return;
-    drawing = true;
-    flush()
-      .catch(report)
-      .finally(() => {
-        drawing = false;
-      });
+    check ??= setInterval(() => {
+      if (!drawing) run(restoreIfTaken);
+    }, CHECK_MS);
+    if (!drawing) run(flush);
   }
 
   return {
@@ -77,6 +100,7 @@ export function createDisplay(
     },
     stop() {
       stopped = true;
+      if (check !== null) clearInterval(check);
     },
   };
 }
